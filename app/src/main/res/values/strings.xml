@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Sprawdzian01Poprawa</string>
+    <string name="title_main">Niesamowity\nZielony Obraz</string>
+    <string name="label_deadline">Termin</string>
+    <string name="label_name_surname">Kamil\nSosnowski</string>
+    <string name="label_number">Numer</string>
+    <string name="label_two">24</string>
+</resources>
